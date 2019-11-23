@@ -41,12 +41,12 @@ Allows the user to construct, sign, and submit transactions to a validator node.
 Can issue queries to the dgc.network Blockchain (through the validator node), request the status of a transaction or account, and verify the response.
 DGC Core contains a client, which can submit transactions to the testnet. My First Transaction guides you through executing your first transaction on the dgc.network Blockchain using the DGC CLI client.
 
-# Validator Nodes
+### Validator Nodes
 Validator nodes are entities in the DGC ecosystem that collectively decide which transactions will be added to the dgc.network Blockchain. The validators use a consensus protocol so that they can tolerate the presence of malicious validators. A validator node maintains the history of all the transactions on the blockchain. Internally, a validator node needs to keep the current state to execute transactions and to calculate the next state. We will learn more about the components of a validator node in Life of a Transaction.
 
 The testnet is a publicly available set of validator nodes, which can be used to try the system. You can also run validator nodes yourself using DGC Core.
 
-# Developers
+### Developers
 The DGC ecosystem supports a wide variety of developers, ranging from people who contribute to DGC Core to those who build applications that use the blockchain. The term “developer” encompasses all of these groups. Developers might:
 
 * Build DGC clients.
@@ -55,7 +55,7 @@ The DGC ecosystem supports a wide variety of developers, ranging from people who
 * Contribute to the dgc.network Blockchain software.
 This site is intended for developers.
 
-Reference
+## Reference
 * DGC Protocol: Key Concepts — Introduces you to the fundamental concepts of the DGC protocol.
 * My First Transaction — Guides you through executing your very first transaction on the dgc.network Blockchain using the DGC CLI client.
 * Getting Started With Rust — Introduces you to a new blockchain programming language called Rust.
