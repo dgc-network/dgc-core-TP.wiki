@@ -73,8 +73,9 @@ In a blockchain, the client does not need to trust the entity from which it is r
 
 ## Validator Node (Validator)
 Clients of the DGC Blockchain create transactions and submit them to a validator node. A validator node runs a consensus protocol (together with other validator nodes), executes the transactions, and stores the transactions and the execution results in the blockchain. Validator nodes decide which transactions will be added to the blockchain and in which order.
-Figure 1.1 Logical components of a validator.
+Figure 1.2 Logical components of a validator.
 ![](https://sawtooth.hyperledger.org/docs/core/releases/1.1/_images/appdev-environment-multi-node.svg)
+
 FIGURE 1.2 LOGICAL COMPONENTS OF A VALIDATOR.
 
 A validator node contains the following logical components:
