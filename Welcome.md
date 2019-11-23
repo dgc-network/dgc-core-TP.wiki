@@ -32,13 +32,14 @@ The DGC ecosystem consists of different types of entities:
 * Validator Nodes
 * Developers
 
-# Clients
+### Clients
 A DGC client:
 
-Is a piece of software that has the capability to interact with the dgc.network Blockchain.
-Can be run by the end user or on behalf of the end user (for example, for a custodial client).
-Allows the user to construct, sign, and submit transactions to a validator node.
-Can issue queries to the dgc.network Blockchain (through the validator node), request the status of a transaction or account, and verify the response.
+* Is a piece of software that has the capability to interact with the dgc.network Blockchain.
+* Can be run by the end user or on behalf of the end user (for example, for a custodial client).
+* Allows the user to construct, sign, and submit transactions to a validator node.
+* Can issue queries to the dgc.network Blockchain (through the validator node), request the status of a transaction or account, and verify the response.
+
 DGC Core contains a client, which can submit transactions to the testnet. My First Transaction guides you through executing your first transaction on the dgc.network Blockchain using the DGC CLI client.
 
 ### Validator Nodes
@@ -53,6 +54,7 @@ The DGC ecosystem supports a wide variety of developers, ranging from people who
 * Build applications to interact with a DGC client.
 * Write smart contracts to execute on the blockchain.
 * Contribute to the dgc.network Blockchain software.
+
 This site is intended for developers.
 
 ## Reference
